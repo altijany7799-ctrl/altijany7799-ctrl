@@ -8,13 +8,13 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 I'm a Software Engineering Student.
-- 📱 I'm passionate about building mobile applications using Flutter and Dart.
-- 🌐 I enjoy creating modern and responsive websites.
-- ⚙️ I'm exploring backend development with Node.js and Express.js.
-- 🔥 I work with Firebase and MySQL databases.
-- 💡 I'm always learning new technologies and improving my skills.
-- 🚀 I love turning ideas into practical software solutions.
+- 🎓 Software Engineering Student.
+- 📱 Flutter Developer passionate about building mobile applications.
+- 🌐 Web Developer interested in modern and responsive websites.
+- ⚙️ Backend Developer using Node.js and Express.js.
+- 🔥 Working with Firebase and MySQL.
+- 💡 Passionate about problem-solving and continuous learning.
+- 🚀 Love building practical solutions through technology.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-### 💻 Technologies I Use
+### 💻 Technologies & Tools
 
 - **Mobile Development:** Flutter, Dart
 - **Frontend Development:** HTML, CSS, JavaScript
@@ -40,23 +40,25 @@
 
 ### 🚀 Featured Projects
 
-<!-- Add your projects here -->
-
 <p align="center">
-  <i>More projects coming soon...</i>
+  <i>Building projects and turning ideas into practical applications.</i>
 </p>
 
 ---
 
-### 📊 My GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
+---
+
+### 🔥 GitHub Streak
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -65,22 +67,21 @@
 
 <p align="center">
   <a href="YOUR_LINKEDIN_URL">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
-  </a>
-  <a href="YOUR_GITHUB_URL">
-    <img src="https://skillicons.dev/icons?i=github" width="40" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
 <p align="center">
-  📧 Email: YOUR_EMAIL
+  <a href="YOUR_GITHUB_URL">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
-### 💬 A Developer's Mindset
+### 💬 Developer Quote
 
-> "Great software is built through continuous learning, creativity, and problem-solving."
+> "Great things are built one line of code at a time."
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
