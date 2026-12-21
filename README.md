@@ -11,10 +11,10 @@
 - 🎓 Software Engineering Student.
 - 📱 Flutter Developer passionate about building mobile applications.
 - 🌐 Web Developer interested in modern and responsive websites.
-- ⚙️ Backend Developer using Node.js and Express.js.
+- ⚙️ Backend Development with Node.js and Express.js.
 - 🔥 Working with Firebase and MySQL.
 - 💡 Passionate about problem-solving and continuous learning.
-- 🚀 Love building practical solutions through technology.
+- 🚀 Building practical solutions through technology.
 
 ---
 
@@ -41,7 +41,7 @@
 ### 🚀 Featured Projects
 
 <p align="center">
-  <i>Building projects and turning ideas into practical applications.</i>
+  <i>Turning ideas into practical applications through code.</i>
 </p>
 
 ---
@@ -49,8 +49,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=altijany7799-ctrl&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altijany7799-ctrl&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -58,7 +58,7 @@
 ### 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=altijany7799-ctrl&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -66,25 +66,19 @@
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="YOUR_GITHUB_URL">
+  <a href="https://github.com/altijany7799-ctrl">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-### 💬 Developer Quote
+### 💬 Developer Mindset
 
-> "Great things are built one line of code at a time."
+> "Great software is built through continuous learning, creativity, and problem-solving."
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=altijany7799-ctrl&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 <p align="center">
